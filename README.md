@@ -1,6 +1,6 @@
 Hi, I'm Nguyen Vinh Phuc 
 
-Software Engineering student at FPT University – Can Tho Campus (expected graduation: Dec 2026). I build backend applications with C# / ASP.NET Core and SQL Server, and I'm open to software development and IT support/helpdesk roles.
+Software Engineering student at FPT University – Can Tho Campus. I build backend applications with C# / ASP.NET Core and SQL Server, and I'm open to software development and IT support/helpdesk roles.
 
 Skills
 Languages: C#, Java, SQL, JavaScript, HTML, CSS
